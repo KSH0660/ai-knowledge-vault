@@ -7,5 +7,6 @@ description: 오래 남길, 잘 정리된 지식 노트(evergreen notes).
 
 ## 노트
 
+- [[notes/AI에게-기록시키기|🤖 AI에게 기록시키기]]
 - [[notes/사용법|이 저장소 사용법]]
 - [[notes/마크다운-치트시트|마크다운 & Obsidian 문법 치트시트]]
